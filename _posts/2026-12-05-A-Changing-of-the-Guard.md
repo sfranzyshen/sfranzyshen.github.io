@@ -29,7 +29,14 @@ Community organizations, faith groups, service providers, and people with lived 
 
 The previous Council failed to adequately address Chico's housing crisis. It also failed to respond thoroughly or adequately to the shelter crisis. Too often, the response stalled while people continued to live outside and the community waited for solutions.
 
-![The cycle of homelessness and the need for solutions](/images/facebook-2026/2026-11-29-cycle.jpg)
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 1em 0;">
+  <a href="/images/facebook-2026/2026-11-29-cycle.jpg" style="flex: 1 1 200px; min-width: 0;">
+    <img src="/images/facebook-2026/2026-11-29-cycle.jpg" alt="The cycle of homelessness and the failures that perpetuate it" style="display: block; width: 100%; height: auto;">
+  </a>
+  <a href="/images/facebook-2026/2026-11-29-break-the-cycle.png" style="flex: 1 1 200px; min-width: 0;">
+    <img src="/images/facebook-2026/2026-11-29-break-the-cycle.png" alt="Break the cycle: steps toward housing, shelter, and community solutions" style="display: block; width: 100%; height: auto;">
+  </a>
+</div>
 
 Shelter is necessary, especially when someone has nowhere safe to go tonight. But shelter alone does not solve a shortage of housing people can afford. We need enough low-barrier options for people facing an immediate crisis and a real commitment to housing they can obtain and keep.
 
