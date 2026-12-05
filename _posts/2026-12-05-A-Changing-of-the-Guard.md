@@ -3,13 +3,13 @@ layout: default
 title: "A Changing of the Guard ... A Chance for Chico to Move Forward"
 date: 2026-12-05
 permalink: /2026/12/05/a-changing-of-the-guard/
-image: "/images/chico-changing-of-the-guard.png"
+image: "/images/chico-our-hometown.jpg"
 categories: [Chico, Housing, Homelessness, Community]
 tags: [Chico, City Council, housing, homelessness, shelter, community partnerships, accountability]
 description: "Chico has a new City Council and a chance to address housing, shelter, and public spaces with the whole community in mind."
 ---
 
-![An illustration of community members, homes, a park and a waterway connected to a city council chamber](/images/chico-changing-of-the-guard.png)
+<p style="text-align: center;"><img src="/images/chico-our-hometown.jpg" alt="Chico ... Our Hometown. A place for everyone, with a tree, house and bicycle." style="width: 100%; max-width: 400px; height: auto;"></p>
 
 **Housing is the issue ... homelessness is the outcome.**
 
