@@ -40,6 +40,16 @@ The previous Council failed to adequately address Chico's housing crisis. It als
 
 Shelter is necessary, especially when someone has nowhere safe to go tonight. But shelter alone does not solve a shortage of housing people can afford. We need enough low-barrier options for people facing an immediate crisis and a real commitment to housing they can obtain and keep.
 
+## Where Is the Pathway to Permanent Housing?
+
+I want to ask every service provider in Chico: **Where is the actual pathway to permanent housing for your clients?** A bed for the night, a case plan, a referral, or a place on a waiting list is not a home. If there is no housing a person can afford and move into, then what is the pathway supposed to lead to?
+
+We already see how difficult it can be to find someone an appropriate shelter placement. People face limited space, assessments, rules, and other barriers just to get a temporary place to stay. If we struggle to find a person a shelter bed, what makes us think there is a clear pathway to permanent housing waiting for them on the other side?
+
+Shelter providers do important work, and we need more shelter, including no-barrier options. But if we just keep making more shelter beds without creating housing people can afford, **what the fuck are we doing?** Where are people supposed to go next? How long are they expected to wait?
+
+Every provider and public agency should be able to explain how people move from shelter into permanent housing, what housing is actually available, what barriers stand in the way, and what resources are needed to overcome them. The City and its partners need to fund and create those housing opportunities and report on how many people obtain and keep a home. We need a system that gives people a real way forward ... not a revolving door of temporary placements.
+
 I want to see our parks and waterways cared for and restored. I want public spaces that everyone can use and enjoy. We can work toward those goals while addressing the needs of people experiencing homelessness and making sure they have safe, realistic places to go. Moving people from one street to another does not solve the problem or create housing.
 
 This new Council has a chance to bring the community together, listen to more voices, and build solutions that work for all of Chico ... including people who cannot afford the higher cost of living. I am excited to see what happens next, and I will be watching for the commitments and actions that turn this opportunity into progress.
