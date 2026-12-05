@@ -29,6 +29,8 @@ Community organizations, faith groups, service providers, and people with lived 
 
 The previous Council failed to adequately address Chico's housing crisis. It also failed to respond thoroughly or adequately to the shelter crisis. Too often, the response stalled while people continued to live outside and the community waited for solutions.
 
+![The cycle of homelessness and the need for solutions](/images/facebook-2026/2026-11-29-cycle.jpg)
+
 Shelter is necessary, especially when someone has nowhere safe to go tonight. But shelter alone does not solve a shortage of housing people can afford. We need enough low-barrier options for people facing an immediate crisis and a real commitment to housing they can obtain and keep.
 
 I want to see our parks and waterways cared for and restored. I want public spaces that everyone can use and enjoy. We can work toward those goals while addressing the needs of people experiencing homelessness and making sure they have safe, realistic places to go. Moving people from one street to another does not solve the problem or create housing.
