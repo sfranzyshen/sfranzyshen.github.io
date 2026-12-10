@@ -35,7 +35,7 @@ The people who made those decisions don’t get to blame Addison and the left fo
 
 Now we have an opportunity to learn from those failures and do better. Let’s bring more community organizations and people with lived experience to the table, support more low-barrier shelter options, and work together on a real plan for more housing people can afford.
 
-We may not agree on everything, but we all want a safer, healthier Chico. Let’s give this council a chance and work together to make progress.
+We may not agree on everything, but we all want a safer, healthier Chico. Let’s give this Mayor, Council, and city staff a chance and work together to make progress.
 
 **Housing is the issue ... homelessness is the outcome!**
 
