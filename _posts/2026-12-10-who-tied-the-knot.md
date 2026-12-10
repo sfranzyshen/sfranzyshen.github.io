@@ -9,7 +9,7 @@ tags: [Chico, City Council, Warren agreement, housing, homelessness, shelter, co
 description: "The Warren agreement, the choices that brought Chico here, and an opportunity to work together on housing and shelter."
 ---
 
-**To those blaming the left and Addison Winslow for the Warren agreement ...**
+**To those blaming the left and Mayor Addison Winslow for the Warren agreement ...**
 
 You keep saying the City’s hands were tied. But let’s remember who helped tie the knot.
 
