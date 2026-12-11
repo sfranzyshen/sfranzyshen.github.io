@@ -26,26 +26,6 @@ I am opinionated and blunt in my ways ... but I try not to be critical or judgme
 
 ---
 
-## Chico Campout for Compassion 2026
-
-**Saturday, November 14, 2026** ... **One Night. Many Locations. One Community.**
-
-Rather than gathering at one central campsite, Chico neighbors can take part across many locations for one shared night of awareness, understanding, and compassion. **You don't have to camp out to participate!** Join a conversation from home, organize an educational gathering, or help spread the word.
-
-**[Learn about the Campout and how to participate →]({{ '/campout/' | relative_url }})**
-
----
-
-## My Homelessness Journey ... July–September 2026
-
-From my first night at the shelter to my first uninterrupted night's sleep in a private room ... a chronological series of personal accounts, original Facebook photographs, and reflections on finding a way forward in Chico.
-
-**[Read the 17-chapter journey and continuing updates →]({{ '/homelessness-journey/' | relative_url }})**
-
-*New October update: [My Homelessness Ended ... But My Work Didn't]({% post_url 2026-10-17-My-Homelessness-Ended-But-My-Work-Didnt %}).*
-
----
-
 **[Browse articles by topic →]({{ '/topics/' | relative_url }})**
 
 ---
